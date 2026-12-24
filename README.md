@@ -1,8 +1,4 @@
-# PureDarwin 2026.12.1 on Proxmox VE
-
-PureDarwin running as a KVM/QEMU virtual machine on Proxmox VE Homelab experiment
-
-## Overview
+## Overview PureDarwin 2026.12.1 on Proxmox VE
 
 This repository documents an experiment running **PureDarwin 2026.12.1** as a virtual machine on **Proxmox VE**. The guest is deployed from an existing disk image and attached to a tagged VLAN through a Proxmox Linux bridge.
 
