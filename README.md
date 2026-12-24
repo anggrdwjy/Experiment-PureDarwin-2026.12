@@ -20,7 +20,7 @@ The Proxmox hardware view shows the following configuration:
   
 ## What Is PureDarwin Built From?
 
-<p align="center"><img src="assets/06-puredarwin-logo.webp" width="300"></p>
+<p align="center"><img src="assets/06-puredarwin-logo.webp" width="200"></p>
 
 PureDarwin is **not a modified macOS installation**. It is an independent, community-built operating system assembled from Apple's published open-source Darwin components, other open-source projects, and code written specifically by the PureDarwin contributors.
 
@@ -28,7 +28,7 @@ The PureDarwin 2026.12.1 release shown in this lab is based on **Darwin 25.5.0 /
 
 PureDarwin uses **Darwin technologies and APIs**, but it is not Apple's macOS distribution and does not include Apple's complete proprietary macOS framework stack. Some familiar macOS frameworks are reimplemented or adapted from open-source projects; compatibility with macOS applications is therefore partial and depends on the frameworks an application requires.
 
-![Main Building Blocks](assets/05-main-building-blocks.png)
+<p align="center"><img src="assets/05-main-building-blocks.png"></p>
 
 ## Core Component PureDarwin
 
