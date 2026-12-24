@@ -17,10 +17,18 @@ The Proxmox hardware view shows the following configuration:
 -   **System disk:** `sata0`, RAW, approximately 6210 MB
 -   **Network device:** VirtIO connected to `vmbr0`, VLAN tag `2374`
 -   **EFI disk:** Present
+-   
+## What Is PureDarwin Built From?
 
-## Core Component PureDarwin
+PureDarwin is **not a modified macOS installation**. It is an independent, community-built operating system assembled from Apple's published open-source Darwin components, other open-source projects, and code written specifically by the PureDarwin contributors.
+
+The PureDarwin 2026.12.1 release shown in this lab is based on **Darwin 25.5.0 / XNU 12377**, the kernel generation used by macOS 26.5. The project combines these components into a bootable system for supported PC and virtual-machine targets.
+
+PureDarwin uses **Darwin technologies and APIs**, but it is not Apple's macOS distribution and does not include Apple's complete proprietary macOS framework stack. Some familiar macOS frameworks are reimplemented or adapted from open-source projects; compatibility with macOS applications is therefore partial and depends on the frameworks an application requires.
 
 ![Main Building Blocks](assets/05-main-building-blocks.png)
+
+## Core Component PureDarwin
 
 | Layer | Upstream / project | Role in PureDarwin |
 |---|---|---|
