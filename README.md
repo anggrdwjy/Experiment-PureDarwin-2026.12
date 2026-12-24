@@ -40,6 +40,23 @@ The following screenshots are included in this repository.
 
 These results are limited to the captured test session. They do not establish long-term stability, full hardware compatibility, or network performance.
 
+## Main building blocks
+
+| Layer | Upstream / project | Role in PureDarwin |
+|---|---|---|
+| Kernel | Apple **XNU** | Hybrid kernel combining Mach, BSD, and IOKit. Provides core process, memory, system-call, and driver infrastructure. |
+| Darwin userland | Apple open-source distributions | Core libraries and services such as Libc, libdispatch, libpthread, Security, SystemConfiguration, IOKit user libraries, `launchd`, and networking utilities. |
+| Boot | PureDarwin **xnu-loader** | Project-written bootloader; Apple's macOS bootloader is not open source. |
+| System frameworks | **Cocotron**, extended by PureDarwin | Foundation-adjacent Cocoa application frameworks including AppKit, CoreGraphics, CoreText, and CoreData. |
+| Runtime and libraries | **NeoDarwin** and Apple sources | Components including `dyld` and corecrypto have lineage from NeoDarwin; PureDarwin also uses Apple's open-source system libraries. |
+| Hardware / driver compatibility | **FreeBSD**, **Haiku**, and Linux driver ports | `fbsdkpi` provides compatibility infrastructure for selected FreeBSD/Linux drivers on XNU. The work builds on FreeBSD LinuxKPI and Haiku's FreeBSD network compatibility code. |
+| ACPI | **uACPI** | Used as the basis for PureDarwin's ACPI platform support. |
+| Desktop | PureDarwin **Argon**, **Wayland**, **neuswc** | Argon is the desktop environment/session; the display stack uses Wayland and the neuswc compositor. |
+| Graphics | **Mesa** and ported GPU drivers | Graphics support combines Mesa with selected AMD, Intel, and NVIDIA driver work. Exact acceleration depends on the target hardware and driver. |
+| Filesystem | PureDarwin ext4 driver and other filesystem components | PureDarwin includes its own ext4 driver; other filesystem support comes from Apple and ported components. |
+| Build system | **Nix** | Reproducible build and image assembly. The project builds its own SDK from open-source headers, so a proprietary Apple SDK is not required. |
+
+
 ## Reproducing the VM
 
 The exact disk-import command and source image format have not yet been recorded. The following is the high-level deployment sequence; adapt it to the actual image format and Proxmox storage ID.
