@@ -17,7 +17,7 @@ The Proxmox hardware view shows the following configuration:
 -   **System disk:** `sata0`, RAW, approximately 6210 MB
 -   **Network device:** VirtIO connected to `vmbr0`, VLAN tag `2374`
 -   **EFI disk:** Present
--   
+  
 ## What Is PureDarwin Built From?
 
 PureDarwin is **not a modified macOS installation**. It is an independent, community-built operating system assembled from Apple's published open-source Darwin components, other open-source projects, and code written specifically by the PureDarwin contributors.
