@@ -1,6 +1,6 @@
-## Overview PureDarwin 2026.12.1 on Proxmox VE
+## Overview PureDarwin 2026.12 on Proxmox VE
 
-This repository documents an experiment running **PureDarwin 2026.12.1** as a virtual machine on **Proxmox VE**. The guest is deployed from an existing disk image and attached to a tagged VLAN through a Proxmox Linux bridge.
+This repository documents an experiment running **PureDarwin 2026.12** as a virtual machine on **Proxmox VE**. The guest is deployed from an existing disk image and attached to a tagged VLAN through a Proxmox Linux bridge.
 
 The documentation and screenshots reflect the observed setup. Details not visible in the supplied screenshots are intentionally marked as unknown or left for later validation.
   
@@ -10,7 +10,7 @@ The documentation and screenshots reflect the observed setup. Details not visibl
 
 PureDarwin is **not a modified macOS installation**. It is an independent, community-built operating system assembled from Apple's published open-source Darwin components, other open-source projects, and code written specifically by the PureDarwin contributors.
 
-The PureDarwin 2026.12.1 release shown in this lab is based on **Darwin 25.5.0 / XNU 12377**, the kernel generation used by macOS 26.5. The project combines these components into a bootable system for supported PC and virtual-machine targets.
+The PureDarwin 2026.12 release shown in this lab is based on **Darwin 25.5.0 / XNU 12377**, the kernel generation used by macOS 26.5. The project combines these components into a bootable system for supported PC and virtual-machine targets.
 
 PureDarwin uses **Darwin technologies and APIs**, but it is not Apple's macOS distribution and does not include Apple's complete proprietary macOS framework stack. Some familiar macOS frameworks are reimplemented or adapted from open-source projects; compatibility with macOS applications is therefore partial and depends on the frameworks an application requires.
 
@@ -35,17 +35,17 @@ PureDarwin uses **Darwin technologies and APIs**, but it is not Apple's macOS di
 ## Installation 
 
 ```
-gitclone https://github.com/anggrdwjy/Experiment-PureDarwin-2026.12.1.git
-cd Experiment-PureDarwin-2026.12.1
+gitclone https://github.com/anggrdwjy/Experiment-PureDarwin-2026.12.git
+cd Experiment-PureDarwin-2026.12
 chmod +x *
 ```
 
-Download PureDarwin 2026.12.1
+Download PureDarwin 2026.12
 ```
 ./download-puredarwin.sh
 ```
 
-Build VM PureDarwin 2026.12.1
+Build VM PureDarwin 2026.12
 ```
 ./build-puredawin.sh
 ```
