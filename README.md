@@ -3,20 +3,6 @@
 This repository documents an experiment running **PureDarwin 2026.12.1** as a virtual machine on **Proxmox VE**. The guest is deployed from an existing disk image and attached to a tagged VLAN through a Proxmox Linux bridge.
 
 The documentation and screenshots reflect the observed setup. Details not visible in the supplied screenshots are intentionally marked as unknown or left for later validation.
-
-## Virtual machine configuration
-
-The Proxmox hardware view shows the following configuration:
-
--   **Memory:** 8.00 GiB
--   **Processors:** 1 socket, 4 cores, CPU type `host`
--   **BIOS:** OVMF (UEFI)
--   **Machine:** `q35`
--   **Display:** Standard VGA (`std`)
--   **SCSI controller:** Default LSI 53C895A
--   **System disk:** `sata0`, RAW, approximately 6210 MB
--   **Network device:** VirtIO connected to `vmbr0`, VLAN tag `2374`
--   **EFI disk:** Present
   
 ## What Is PureDarwin Built From?
 
@@ -45,6 +31,24 @@ PureDarwin uses **Darwin technologies and APIs**, but it is not Apple's macOS di
 | Graphics | **Mesa** and ported GPU drivers | Graphics support combines Mesa with selected AMD, Intel, and NVIDIA driver work. Exact acceleration depends on the target hardware and driver. |
 | Filesystem | PureDarwin ext4 driver and other filesystem components | PureDarwin includes its own ext4 driver; other filesystem support comes from Apple and ported components. |
 | Build system | **Nix** | Reproducible build and image assembly. The project builds its own SDK from open-source headers, so a proprietary Apple SDK is not required. |
+
+## Installation 
+
+```
+gitclone https://github.com/anggrdwjy/Experiment-PureDarwin-2026.12.1.git
+cd Experiment-PureDarwin-2026.12.1
+chmod +x *
+```
+
+Download PureDarwin 2026.12.1
+```
+./download-puredarwin.sh
+```
+
+Build VM PureDarwin 2026.12.1
+```
+./build-puredawin.sh
+```
 
 ## Screenshots
 
